@@ -50,7 +50,7 @@ export const experiences = [
   {
     company: "Hivangaimmo",
     role: "Développeur Fullstack",
-    period: "Fév 2026 — Nov 2026",
+    period: "Fév 2026 —",
     points: [
       "Conception et développement de A à Z de la plateforme digitale d'agence immobilière hivangaimmo.com, pensée pour les défis du marché local.",
       "Optimisation de la relation bailleur-locataire grâce au numérique.",
